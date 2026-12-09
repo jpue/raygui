@@ -4638,7 +4638,7 @@ void GuiLoadStyle(const char *fileName)
     if (rgsFile != NULL)
     {
         char buffer[MAX_LINE_BUFFER_SIZE] = { 0 };
-        fgets(buffer, MAX_LINE_BUFFER_SIZE, rgsFile);
+        (void) fgets(buffer, MAX_LINE_BUFFER_SIZE, rgsFile);
 
         if (buffer[0] == '#')
         {
@@ -4715,7 +4715,7 @@ void GuiLoadStyle(const char *fileName)
                     default: break;
                 }
 
-                fgets(buffer, MAX_LINE_BUFFER_SIZE, rgsFile);
+                (void) fgets(buffer, MAX_LINE_BUFFER_SIZE, rgsFile);
             }
         }
         else tryBinary = true;
